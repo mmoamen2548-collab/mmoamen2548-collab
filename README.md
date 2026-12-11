@@ -1,16 +1,81 @@
-## Hi there 👋
+# Mahmoud Singer 👋
 
-<!--
-**mmoamen2548-collab/mmoamen2548-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Flutter Developer | Full-Stack Developer | Problem Solver
 
-Here are some ideas to get you started:
+💻 Computer Science Student passionate about software development and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building mobile and web applications, solving programming challenges, and exploring new technologies.
+
+- 📱 Flutter & Dart Developer
+- 🌐 Frontend & Backend Development
+- 🧠 Problem Solving & Data Structures
+- 🗄️ Databases & API Development
+- 🚀 Always learning and building new projects
+
+---
+
+## 💻 Tech Stack
+
+### Mobile Development
+
+\
+
+
+### Frontend Development
+
+
+\
+
+
+### Backend & Database
+
+\
+
+
+### Programming & Tools
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 🏥 CareSync – Smart Nursing Care Platform
+
+A Flutter-based healthcare platform featuring:
+
+- ICU patient monitoring
+- Smart alerts
+- Device integration prototype
+- Nurse and doctor workflows
+
+### 📊 CRM Pro
+
+A Customer Relationship Management project featuring:
+
+- Customer management
+- Dashboard and reports
+- MongoDB integration
+- Node.js backend
+
+[View CRM Pro Repository](https://github.com/mmoamen2548-collab/CRM-pro)
+
+---
+
+## 📈 GitHub Analytics
+
+
+
+
+
+---
+
+## 🤝 Connect With Me
+
+
+
+---
+
+\<p align="center">   \<b>Code. Learn. Solve. Build. Repeat. 🚀\</b> \</p>
